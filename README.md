@@ -64,12 +64,20 @@ I build web apps end to end, from the database to the screen. By day I work on a
 
 ## Earlier projects
 
-[Shark Cafe](https://wanadebotman.github.io/Shark-Cafe/) · burgers, braai and cold drinks, with a live total and WhatsApp checkout<br>
-[Eataly Hub](https://wanadebotman.github.io/Eataly-Hub/) · an Italian menu in eight chapters, with ordering and table bookings<br>
-[AURA Essentials](https://wanadebotman.github.io/E-commerce-website/) · a storefront for everyday essentials, with filters, sorting and a saved bag<br>
-[PathFinder AI](https://wanadebotman.github.io/PathFinder-AI-The-Career-Architect-For-Next-Gen-Enigeers/) · step-by-step roadmaps for four engineering fields, with XP and ranks<br>
-[AssetFlow](https://wanadebotman.github.io/IT-Asset-Manager/) · tracks office devices, who has each one and when every warranty runs out<br>
-[Finance Pulse](https://wanadebotman.github.io/Finance-Pulse-Money-Intelligence-Dashboard/) · spending, budgets and savings goals in rands, month by month
+Smaller sites, each live on GitHub Pages. Click a card to open it.
+
+<p>
+  <a href="https://wanadebotman.github.io/Shark-Cafe/"><img src="assets/early-shark-cafe.webp" alt="Shark Cafe, an ordering site" width="32%"></a>
+  <a href="https://wanadebotman.github.io/Eataly-Hub/"><img src="assets/early-eataly-hub.webp" alt="Eataly Hub, a restaurant site" width="32%"></a>
+  <a href="https://wanadebotman.github.io/E-commerce-website/"><img src="assets/early-aura.webp" alt="AURA Essentials, an online shop" width="32%"></a>
+</p>
+<p>
+  <a href="https://wanadebotman.github.io/PathFinder-AI-The-Career-Architect-For-Next-Gen-Enigeers/"><img src="assets/early-pathfinder.webp" alt="PathFinder AI, a career planner" width="32%"></a>
+  <a href="https://wanadebotman.github.io/IT-Asset-Manager/"><img src="assets/early-assetflow.webp" alt="AssetFlow, an asset tracker" width="32%"></a>
+  <a href="https://wanadebotman.github.io/Finance-Pulse-Money-Intelligence-Dashboard/"><img src="assets/early-finance-pulse.webp" alt="Finance Pulse, a budget dashboard" width="32%"></a>
+</p>
+
+<sub>Source: [Shark Cafe](https://github.com/WanadeBotman/Shark-Cafe) · [Eataly Hub](https://github.com/WanadeBotman/Eataly-Hub) · [AURA Essentials](https://github.com/WanadeBotman/E-commerce-website) · [PathFinder AI](https://github.com/WanadeBotman/PathFinder-AI-The-Career-Architect-For-Next-Gen-Enigeers) · [AssetFlow](https://github.com/WanadeBotman/IT-Asset-Manager) · [Finance Pulse](https://github.com/WanadeBotman/Finance-Pulse-Money-Intelligence-Dashboard)</sub>
 
 <br>
 
