@@ -5,6 +5,8 @@ I enjoy building clean, modern, and responsive applications — and I’m always
 
 If I have an idea, I like turning it into a real, working system 🚀
 
+🌐 **Portfolio:** [wanade-portfolio.vercel.app](https://wanade-portfolio.vercel.app)
+
 ---
 
 ### 👨‍💻 About Me
@@ -60,6 +62,7 @@ A healthcare platform with separate patient, doctor, and admin portals, built wi
 ---
 
 ### 📫 Let’s Connect
+- 🌐 Portfolio: **[wanade-portfolio.vercel.app](https://wanade-portfolio.vercel.app)**
 - 📧 Email: **botmanwanade11@gmail.com**
 
 ---
