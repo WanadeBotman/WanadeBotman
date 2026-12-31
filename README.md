@@ -83,5 +83,8 @@ Smaller sites, each live on GitHub Pages. Click a card to open it.
 
 ## Education
 
-**Diploma in Information Technology** · Damelin College, NQF Level 6 · 2023 to 2025<br>
-**Front-End Development Program** · Coddy.tech · 2025
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/education-light.svg">
+  <img alt="Diploma in Information Technology, Damelin College, NQF Level 6, 2023 to 2025. Front-End Development Program, Coddy.tech, 2025." src="assets/education-dark.svg" width="100%">
+</picture>
