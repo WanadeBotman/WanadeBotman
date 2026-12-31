@@ -36,7 +36,7 @@ I build web apps end to end, from the database to the screen. By day I work on a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
-  <img alt="Junior Full-Stack Developer at Unitac Solutions, Midrand, March 2026 to now. Full-stack work on a production healthcare platform with three portals, two parallel codebases kept consistent, and production-blocking bug fixes. Medi-Assist: an AI symptom-triage checker on the Anthropic API, the patient, doctor and admin portal frontends, and live authenticated endpoints with Supabase Realtime notifications. Occreamed: helped migrate a legacy static HTML site into a component-based Node.js web app." src="assets/experience-dark.svg" width="100%">
+  <img alt="Junior Full-Stack Developer at Unitac Solutions, Midrand, March 2026 to now: full-stack features for a production healthcare platform with three portals, two parallel codebases kept consistent, and production-blocking bug fixes. Projects: Medi-Assist and the Occreamed platform redesign. Before that, Software Development Learner at Unitac Solutions through a learnership, January to February 2026." src="assets/experience-dark.svg" width="100%">
 </picture>
 
 <br>
