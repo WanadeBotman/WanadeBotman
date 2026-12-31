@@ -33,22 +33,11 @@ I build web apps end to end, from the database to the screen. By day I work on a
 
 ## Experience
 
-**Junior Full-Stack Developer** · Unitac Solutions, Midrand<br>
-<sub>March 2026 to now. Joined through a learnership in January 2026.</sub>
-
-- Build features across the full stack of a production healthcare platform with three portals: React and TypeScript UI, backend CRUD, database work and frontend-to-backend integration.
-- Keep two parallel codebases of the same platform, a Vite and React app and a Next.js rebuild, consistent in behaviour and design.
-- Fixed production-blocking bugs, including a silent module-loading failure from an unresolved Vite asset import, a duplicated auth provider, async timestamp errors and build pipeline failures.
-
-**Medi-Assist** · multi-portal healthcare platform
-
-- An AI symptom-triage checker on the Anthropic API that routes patients by urgency.
-- The frontend for the patient, doctor and admin portals, including a doctor portal with appointments, patients, telehealth, prescriptions, analytics and messaging.
-- Live Bearer-token-authenticated endpoints in place of mock data, and real-time notifications with Supabase Realtime.
-
-**Occreamed platform redesign** · frontend
-
-- Helped migrate a legacy static HTML site into a component-based web app on Node.js, with faster loads on key landing pages.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
+  <img alt="Junior Full-Stack Developer at Unitac Solutions, Midrand, March 2026 to now. Full-stack work on a production healthcare platform with three portals, two parallel codebases kept consistent, and production-blocking bug fixes. Medi-Assist: an AI symptom-triage checker on the Anthropic API, the patient, doctor and admin portal frontends, and live authenticated endpoints with Supabase Realtime notifications. Occreamed: helped migrate a legacy static HTML site into a component-based Node.js web app." src="assets/experience-dark.svg" width="100%">
+</picture>
 
 <br>
 
